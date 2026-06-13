@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- ── Manifest-only (normal/install-time) permissions ─────────────────────
+         These are automatically granted at install; the user is never prompted.
+         This is the "manifest-only" tier of the I6 permission contrast. -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+    <uses-permission android:name="android.permission.VIBRATE" />
+
+    <!-- ── Runtime (dangerous) permission ─────────────────────────────────────
+         POST_NOTIFICATIONS must ALSO be declared here on all API levels, but on
+         API 33+ it is additionally requested at runtime via RequestPermission().
+         On API 26–32 the manifest declaration alone is sufficient (implicitly granted).
+         This split is the I6 desired "manifest-only vs runtime" talking point.       -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
+    <application
+        android:name=".CalorieApp"
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.AndroidFinal">
+
+        <!-- LAUNCHER: animated splash, routes by onboarding state -->
+        <activity
+            android:name=".ui.splash.SplashActivity"
+            android:exported="true"
+            android:theme="@style/Theme.AndroidFinal.Splash">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Onboarding flow (not exported — only reachable from SplashActivity) -->
+        <activity
+            android:name=".ui.onboarding.OnboardingActivity"
+            android:exported="false" />
+
+        <!-- Main DrawerLayout host -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="false" />
+
+        <!-- Food logging screen — launched via explicit Intent from DashboardFragment FAB -->
+        <activity
+            android:name=".ui.addfood.AddFoodActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+        <!--
+            FoodLog ContentProvider.
+            exported=false: no other app needs this data (I6 secure default).
+            Contrast with BootReceiver below which MUST be exported=true.
+        -->
+        <provider
+            android:name=".data.provider.FoodLogProvider"
+            android:authorities="hr.algebra.androidfinal.provider"
+            android:exported="false" />
+
+        <!--
+            ReminderReceiver — fired by AlarmManager PendingIntent (alarm PendingIntent #1).
+            exported=false: the alarm intent comes from this app's own PendingIntent,
+            not from an external process. No external app needs to trigger this.
+        -->
+        <receiver
+            android:name=".service.receiver.ReminderReceiver"
+            android:exported="false" />
+
+        <!--
+            BootReceiver — receives BOOT_COMPLETED from the OS after every device reboot.
+            exported=true is REQUIRED: BOOT_COMPLETED is a system broadcast sent by the
+            Android OS (a separate process), so the receiver must be accessible externally.
+            This is the canonical "exported=true is required" example to cite at defense.
+        -->
+        <receiver
+            android:name=".service.receiver.BootReceiver"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+            </intent-filter>
+        </receiver>
+
+    </application>
+
+</manifest>

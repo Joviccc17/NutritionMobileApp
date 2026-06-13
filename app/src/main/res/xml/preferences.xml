@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    I4 minimal — dynamic SharedPreferences.
+
+    Keys here are defined in XML and managed by the preference framework
+    (PreferenceManager.getDefaultSharedPreferences). Contrast with PrefsManager,
+    where every key is a compile-time constant in Constants.kt (static usage).
+    Both write to SharedPreferences; the "dynamic" label refers to the key lifecycle:
+    the framework controls read/write here, not hand-written getter/setter properties.
+-->
+<PreferenceScreen
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <PreferenceCategory app:title="@string/pref_category_appearance">
+
+        <ListPreference
+            app:key="pref_theme"
+            app:title="@string/pref_theme_title"
+            app:entries="@array/pref_theme_entries"
+            app:entryValues="@array/pref_theme_values"
+            app:defaultValue="system"
+            app:useSimpleSummaryProvider="true" />
+
+    </PreferenceCategory>
+
+    <PreferenceCategory app:title="@string/pref_category_notifications">
+
+        <SwitchPreferenceCompat
+            app:key="pref_reminder_enabled"
+            app:title="@string/pref_reminder_title"
+            app:summary="@string/pref_reminder_summary"
+            app:defaultValue="true" />
+
+        <!--
+            dependency="pref_reminder_enabled" greys this out automatically
+            when the switch is off — built-in UX with zero extra code.
+        -->
+        <ListPreference
+            app:key="pref_reminder_hour"
+            app:title="@string/pref_reminder_time_title"
+            app:entries="@array/pref_reminder_hours_entries"
+            app:entryValues="@array/pref_reminder_hours_values"
+            app:defaultValue="13"
+            app:useSimpleSummaryProvider="true"
+            app:dependency="pref_reminder_enabled" />
+
+    </PreferenceCategory>
+
+    <PreferenceCategory app:title="@string/pref_category_data">
+
+        <Preference
+            app:key="pref_clear_data"
+            app:title="@string/pref_clear_data_title"
+            app:summary="@string/pref_clear_data_summary" />
+
+    </PreferenceCategory>
+
+    <PreferenceCategory app:title="@string/pref_category_about">
+
+        <Preference
+            app:key="pref_about"
+            app:title="@string/pref_about_title"
+            app:summary="@string/pref_about_summary"
+            app:selectable="false" />
+
+    </PreferenceCategory>
+
+</PreferenceScreen>

@@ -1,0 +1,89 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Base theme — Material3 DayNight with the app's custom color scheme -->
+    <style name="Base.Theme.AndroidFinal" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Primary brand color -->
+        <item name="colorPrimary">@color/brand_primary</item>
+        <item name="colorOnPrimary">@color/brand_on_primary</item>
+        <item name="colorPrimaryContainer">@color/brand_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/brand_on_primary_container</item>
+        <!-- Secondary -->
+        <item name="colorSecondary">@color/brand_secondary</item>
+        <item name="colorOnSecondary">@color/brand_on_secondary</item>
+        <item name="colorSecondaryContainer">@color/brand_secondary_container</item>
+        <item name="colorOnSecondaryContainer">@color/brand_on_secondary_container</item>
+        <!-- Tertiary -->
+        <item name="colorTertiary">@color/brand_tertiary</item>
+        <item name="colorOnTertiary">@color/brand_on_tertiary</item>
+        <item name="colorTertiaryContainer">@color/brand_tertiary_container</item>
+        <item name="colorOnTertiaryContainer">@color/brand_on_tertiary_container</item>
+        <!-- Surface / background -->
+        <item name="android:colorBackground">@color/color_background</item>
+        <item name="colorSurface">@color/color_surface</item>
+        <item name="colorOnSurface">@color/color_on_surface</item>
+        <item name="colorSurfaceVariant">@color/color_surface_variant</item>
+        <item name="colorOnSurfaceVariant">@color/color_on_surface_variant</item>
+        <item name="colorOutline">@color/color_outline</item>
+        <!-- Error -->
+        <item name="colorError">@color/color_error</item>
+        <item name="colorOnError">@color/color_on_error</item>
+        <!-- Preference screen theming -->
+        <item name="preferenceTheme">@style/PreferenceThemeOverlay.v14.Material</item>
+    </style>
+
+    <style name="Theme.AndroidFinal" parent="Base.Theme.AndroidFinal" />
+
+    <!-- Splash screen theme — no title bar, primary color background -->
+    <style name="Theme.AndroidFinal.Splash" parent="Base.Theme.AndroidFinal">
+        <item name="android:windowBackground">@color/brand_primary</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowFullscreen">false</item>
+        <item name="android:windowLightStatusBar" tools:ignore="NewApi">false</item>
+    </style>
+
+    <!--
+        Custom widget styles (I1 desired outcome — vlastiti stilovi / custom styles)
+        These extend Material3 component styles and apply our app-specific tokens.
+    -->
+
+    <!-- Card style with consistent radius, elevation, and padding -->
+    <style name="Widget.Calorie.Card" parent="Widget.Material3.CardView.Elevated">
+        <item name="cardCornerRadius">@dimen/card_radius</item>
+        <item name="cardElevation">@dimen/card_elevation</item>
+        <item name="contentPadding">@dimen/card_content_padding</item>
+    </style>
+
+    <!-- Primary filled button with rounded corners -->
+    <style name="Widget.Calorie.Button.Primary" parent="Widget.Material3.Button">
+        <item name="cornerRadius">@dimen/card_radius</item>
+    </style>
+
+    <!-- Outlined button variant -->
+    <style name="Widget.Calorie.Button.Secondary" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="cornerRadius">@dimen/card_radius</item>
+    </style>
+
+    <!-- Large headline text — used for screen titles and section headers -->
+    <style name="TextAppearance.Calorie.Headline" parent="TextAppearance.Material3.HeadlineMedium">
+        <item name="android:textSize">@dimen/text_size_headline</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+
+    <!-- Large stat numbers — used for the calorie ring center text and macro values -->
+    <style name="TextAppearance.Calorie.Stat" parent="TextAppearance.Material3.DisplaySmall">
+        <item name="android:textSize">@dimen/text_size_stat</item>
+        <item name="android:fontFamily">sans-serif-light</item>
+    </style>
+
+    <!-- Smaller caption-style label — used under stat numbers -->
+    <style name="TextAppearance.Calorie.Caption" parent="TextAppearance.Material3.BodySmall">
+        <item name="android:textSize">@dimen/text_size_caption</item>
+    </style>
+
+    <!-- Macro card label style -->
+    <style name="TextAppearance.Calorie.MacroLabel" parent="TextAppearance.Material3.LabelMedium">
+        <item name="android:textSize">@dimen/text_size_body</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+
+</resources>

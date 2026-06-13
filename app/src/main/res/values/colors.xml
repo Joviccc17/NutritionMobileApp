@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base Android colors (keep for legacy references) -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Brand / primary palette (light mode) — warm orange tones fitting a calorie/energy theme -->
+    <color name="brand_primary">#C1440E</color>
+    <color name="brand_on_primary">#FFFFFF</color>
+    <color name="brand_primary_container">#FFDBCF</color>
+    <color name="brand_on_primary_container">#3D0900</color>
+
+    <!-- Secondary palette (light mode) — muted brown-rose -->
+    <color name="brand_secondary">#77574E</color>
+    <color name="brand_on_secondary">#FFFFFF</color>
+    <color name="brand_secondary_container">#FFDAD3</color>
+    <color name="brand_on_secondary_container">#2C150F</color>
+
+    <!-- Tertiary palette (light mode) — warm amber -->
+    <color name="brand_tertiary">#715B2E</color>
+    <color name="brand_on_tertiary">#FFFFFF</color>
+    <color name="brand_tertiary_container">#FCDEA8</color>
+    <color name="brand_on_tertiary_container">#261A00</color>
+
+    <!-- Surface / background (light mode) -->
+    <color name="color_background">#FFF8F6</color>
+    <color name="color_on_background">#221917</color>
+    <color name="color_surface">#FFF8F6</color>
+    <color name="color_on_surface">#221917</color>
+    <color name="color_surface_variant">#F5DED8</color>
+    <color name="color_on_surface_variant">#53433F</color>
+    <color name="color_outline">#85726E</color>
+
+    <!-- Error (light mode) -->
+    <color name="color_error">#BA1A1A</color>
+    <color name="color_on_error">#FFFFFF</color>
+
+    <!-- Brand / primary palette (dark mode) -->
+    <color name="brand_primary_dark">#FFB59F</color>
+    <color name="brand_on_primary_dark">#651800</color>
+    <color name="brand_primary_container_dark">#8B2D0A</color>
+    <color name="brand_on_primary_container_dark">#FFDBCF</color>
+
+    <!-- Secondary palette (dark mode) -->
+    <color name="brand_secondary_dark">#E7BDB5</color>
+    <color name="brand_on_secondary_dark">#442A23</color>
+    <color name="brand_secondary_container_dark">#5D4039</color>
+    <color name="brand_on_secondary_container_dark">#FFDAD3</color>
+
+    <!-- Surface / background (dark mode) -->
+    <color name="color_background_dark">#1A1110</color>
+    <color name="color_on_background_dark">#EFE0DD</color>
+    <color name="color_surface_dark">#1A1110</color>
+    <color name="color_on_surface_dark">#EFE0DD</color>
+
+    <!-- Custom semantic colors (used directly in layouts/code) -->
+    <color name="calorie_ring_track">#F5DED8</color>
+    <color name="calorie_ring_progress">#C1440E</color>
+    <color name="calorie_ring_track_dark">#53433F</color>
+    <color name="calorie_ring_progress_dark">#FFB59F</color>
+
+    <!-- Macro nutrient indicator colors -->
+    <color name="macro_protein">#1565C0</color>
+    <color name="macro_carbs">#E65100</color>
+    <color name="macro_fat">#6A1B9A</color>
+</resources>

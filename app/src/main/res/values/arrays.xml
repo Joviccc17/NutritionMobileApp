@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Settings: theme preference -->
+    <string-array name="pref_theme_entries">
+        <item>@string/pref_theme_light</item>
+        <item>@string/pref_theme_dark</item>
+        <item>@string/pref_theme_system</item>
+    </string-array>
+    <string-array name="pref_theme_values">
+        <item>light</item>
+        <item>dark</item>
+        <item>system</item>
+    </string-array>
+
+    <!-- Settings: reminder hour list (7:00–21:00) -->
+    <string-array name="pref_reminder_hours_entries">
+        <item>7:00</item>
+        <item>8:00</item>
+        <item>9:00</item>
+        <item>10:00</item>
+        <item>11:00</item>
+        <item>12:00</item>
+        <item>13:00</item>
+        <item>14:00</item>
+        <item>15:00</item>
+        <item>16:00</item>
+        <item>17:00</item>
+        <item>18:00</item>
+        <item>19:00</item>
+        <item>20:00</item>
+        <item>21:00</item>
+    </string-array>
+    <string-array name="pref_reminder_hours_values">
+        <item>7</item>
+        <item>8</item>
+        <item>9</item>
+        <item>10</item>
+        <item>11</item>
+        <item>12</item>
+        <item>13</item>
+        <item>14</item>
+        <item>15</item>
+        <item>16</item>
+        <item>17</item>
+        <item>18</item>
+        <item>19</item>
+        <item>20</item>
+        <item>21</item>
+    </string-array>
+
+    <!--
+        Profile / Onboarding dropdown entries.
+        Order MUST match the enum ordinals:
+          ActivityLevel: SEDENTARY(0), LIGHTLY_ACTIVE(1), MODERATELY_ACTIVE(2), VERY_ACTIVE(3)
+          Goal:          LOSE_WEIGHT(0), MAINTAIN(1), GAIN_WEIGHT(2)
+    -->
+    <string-array name="activity_level_entries">
+        <item>@string/activity_sedentary</item>
+        <item>@string/activity_lightly_active</item>
+        <item>@string/activity_moderately_active</item>
+        <item>@string/activity_very_active</item>
+    </string-array>
+    <string-array name="goal_entries">
+        <item>@string/goal_lose_weight</item>
+        <item>@string/goal_maintain</item>
+        <item>@string/goal_gain_weight</item>
+    </string-array>
+
+</resources>

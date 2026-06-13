@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Tablet overrides (sw600dp — screens ≥ 600 dp wide, e.g. 7-inch tablets).
+    Only values that benefit from more space are listed here; everything else
+    falls through to the default dimens.xml.
+-->
+<resources>
+    <!-- Larger spacing so content doesn't hug the edges on wide screens -->
+    <dimen name="spacing_md">24dp</dimen>
+    <dimen name="spacing_lg">32dp</dimen>
+    <dimen name="spacing_xl">48dp</dimen>
+
+    <!-- Bigger calorie ring on tablets -->
+    <dimen name="ring_size">280dp</dimen>
+    <dimen name="ring_stroke_width">20dp</dimen>
+
+    <!-- Slightly larger text to leverage screen real estate -->
+    <dimen name="text_size_headline">28sp</dimen>
+    <dimen name="text_size_stat">44sp</dimen>
+
+    <!-- Taller nav drawer header on wider screens -->
+    <dimen name="nav_header_height">200dp</dimen>
+</resources>

@@ -1,0 +1,186 @@
+<resources>
+    <string name="app_name">Praćač Kalorija</string>
+
+    <!-- Generic actions -->
+    <string name="btn_ok">U redu</string>
+    <string name="btn_cancel">Odustani</string>
+    <string name="btn_save">Spremi</string>
+    <string name="btn_delete">Obriši</string>
+    <string name="btn_confirm">Potvrdi</string>
+    <string name="btn_add">Dodaj</string>
+    <string name="btn_search">Pretraži</string>
+    <string name="btn_next">Dalje</string>
+    <string name="btn_back">Natrag</string>
+    <string name="btn_finish">Početak</string>
+    <string name="btn_edit">Uredi</string>
+    <string name="btn_close">Zatvori</string>
+    <string name="btn_retry">Pokušaj ponovo</string>
+    <string name="btn_share">Podijeli</string>
+
+    <!-- Navigation drawer -->
+    <string name="nav_drawer_open">Otvori izbornik za navigaciju</string>
+    <string name="nav_drawer_close">Zatvori izbornik za navigaciju</string>
+    <string name="nav_dashboard">Početna</string>
+    <string name="nav_history">Povijest</string>
+    <string name="nav_profile">Profil</string>
+    <string name="nav_settings">Postavke</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_title_identity">Tko ste?</string>
+    <string name="onboarding_title_body">Vaše tijelo</string>
+    <string name="onboarding_title_goal">Vaš cilj</string>
+    <string name="label_name">Ime</string>
+    <string name="hint_name">Unesite vaše ime</string>
+    <string name="label_age">Dob</string>
+    <string name="hint_age">Godine</string>
+    <string name="label_gender">Spol</string>
+    <string name="gender_male">Muški</string>
+    <string name="gender_female">Ženski</string>
+    <string name="label_height">Visina (cm)</string>
+    <string name="hint_height">cm</string>
+    <string name="label_weight">Težina (kg)</string>
+    <string name="hint_weight">kg</string>
+    <string name="label_activity_level">Razina aktivnosti</string>
+    <string name="activity_sedentary">Sjedilački način života</string>
+    <string name="activity_lightly_active">Lagano aktivan</string>
+    <string name="activity_moderately_active">Umjereno aktivan</string>
+    <string name="activity_very_active">Vrlo aktivan</string>
+    <string name="label_goal">Cilj</string>
+    <string name="goal_lose_weight">Mršavljenje</string>
+    <string name="goal_maintain">Održavanje težine</string>
+    <string name="goal_gain_weight">Dobivanje na masi</string>
+    <string name="daily_target_preview">Vaš dnevni cilj: %d kcal</string>
+
+    <!-- Dashboard -->
+    <string name="greeting">Zdravo, %s!</string>
+    <string name="greeting_default">Zdravo!</string>
+    <string name="label_calories">Kalorije</string>
+    <string name="label_daily_target">Dnevni cilj</string>
+    <string name="calories_progress">%1$d / %2$d kcal</string>
+    <string name="label_protein">Proteini</string>
+    <string name="label_carbs">Ugljikohidrati</string>
+    <string name="label_fat">Masti</string>
+    <string name="macro_grams">%d g</string>
+    <string name="no_food_logged">Danas niste unijeli hranu.\nDodajte obrok pritiskom na +.</string>
+    <string name="fab_add_description">Unesi obrok</string>
+
+    <!-- Food log item -->
+    <string name="food_kcal">%d kcal</string>
+    <string name="food_logged_at">u %s</string>
+    <string name="food_macros">P: %1$dg  U: %2$dg  M: %3$dg</string>
+
+    <!-- Add food screen -->
+    <string name="title_add_food">Unos hrane</string>
+    <string name="tab_manual_entry">Ručni unos</string>
+<string name="tab_search_food">Pretraži</string>
+    <string name="tab_local_food">Lokalno</string>
+    <string name="hint_search_local_food">Pretraži lokalne namirnice…</string>
+    <string name="local_food_empty">Nema pronađenih namirnica.</string>
+    <string name="hint_food_name">Naziv hrane *</string>
+    <string name="hint_food_kcal">Kalorije (kcal) *</string>
+    <string name="hint_food_protein">Proteini (g, opcionalno)</string>
+    <string name="hint_food_carbs">Ugljikohidrati (g, opcionalno)</string>
+    <string name="hint_food_fat">Masti (g, opcionalno)</string>
+    <string name="hint_serving_grams">Veličina obroka (g)</string>
+    <string name="btn_log_food">Unesi hranu</string>
+    <string name="food_logged_success">Hrana je unesena!</string>
+
+    <!-- API search -->
+    <string name="hint_search_food">Pretraži hranu…</string>
+    <string name="search_prompt">Unesite naziv hrane za pretragu Open Food Facts</string>
+    <string name="search_results_empty">Nema rezultata</string>
+    <string name="search_offline">Nema internetske veze</string>
+    <string name="search_loading">Pretraživanje…</string>
+    <string name="search_error">Pretraživanje nije uspjelo. Pokušajte ponovo.</string>
+    <string name="btn_view_on_off">Pogledaj na Open Food Facts</string>
+    <string name="search_per_100g">na 100g</string>
+
+    <!-- Serving size dialog -->
+    <string name="dialog_serving_title">Veličina obroka</string>
+    <string name="dialog_serving_message">Unesite količinu u gramima:</string>
+    <string name="search_food_added">%s dodano!</string>
+
+    <!-- History -->
+    <string name="title_history">Povijest</string>
+    <string name="history_empty">Nema zabilježene prehrane.\nPočnite unositi obroke!</string>
+    <string name="history_day_total">Ukupno: %d kcal</string>
+
+    <!-- Profile -->
+    <string name="title_profile">Profil</string>
+    <string name="btn_save_profile">Spremi promjene</string>
+    <string name="profile_saved">Profil je uspješno ažuriran</string>
+
+    <!-- Settings -->
+    <string name="title_settings">Postavke</string>
+    <string name="pref_category_appearance">Izgled</string>
+    <string name="pref_category_notifications">Obavijesti</string>
+    <string name="pref_category_data">Podaci</string>
+    <string name="pref_theme_title">Tema</string>
+    <string name="pref_theme_light">Svijetla</string>
+    <string name="pref_theme_dark">Tamna</string>
+    <string name="pref_theme_system">Zadano sustava</string>
+    <string name="pref_reminder_title">Dnevni podsjetnik</string>
+    <string name="pref_reminder_summary">Podsjeti me da unesem hranu ako nisam do određenog vremena</string>
+    <string name="pref_reminder_time_title">Vrijeme podsjetnika</string>
+    <string name="pref_clear_data_title">Obriši sve podatke</string>
+    <string name="pref_clear_data_summary">Briše sve unose hrane i podatke profila</string>
+    <string name="pref_category_about">O aplikaciji</string>
+    <string name="pref_about_title">Praćač Kalorija</string>
+    <string name="pref_about_summary">Verzija 1.0 · hr.algebra.androidfinal</string>
+
+    <!-- Profile screen -->
+    <string name="profile_edit_subtitle">Ažurirajte profil za ponovni izračun dnevnog cilja kalorija.</string>
+
+    <!-- Notifications -->
+    <string name="notification_permission_denied">Dopuštenje za obavijesti odbijeno — podsjetnici za obroke neće se prikazivati.</string>
+    <string name="notification_channel_reminders">Podsjetnici</string>
+    <string name="notification_channel_reminders_desc">Dnevni podsjetnici za unos hrane</string>
+    <string name="notification_reminder_title">Ne zaboravite unijeti obroke!</string>
+    <string name="notification_reminder_text">Danas niste unijeli hranu. Dodirnite za otvaranje Praćača Kalorija.</string>
+
+    <!-- Dialogs -->
+    <string name="dialog_delete_food_title">Obriši unos?</string>
+    <string name="dialog_delete_food_message">Jeste li sigurni da želite ukloniti ovaj unos hrane?</string>
+    <string name="dialog_clear_data_title">Obrisati sve podatke?</string>
+    <string name="dialog_clear_data_message">Ovo će trajno izbrisati sve vaše unose hrane i podatke profila. Ova radnja se ne može poništiti.</string>
+    <string name="dialog_about_title">O Praćaču Kalorija</string>
+    <string name="dialog_about_message">Sveučilišni projekt koji demonstrira Android arhitekturne prakse.\n\nVerzija 1.0\nPaket: hr.algebra.androidfinal</string>
+
+    <!-- Options menu -->
+    <string name="menu_share">Podijeli napredak</string>
+    <string name="menu_settings">Postavke</string>
+    <string name="menu_about">O aplikaciji</string>
+
+    <!-- Share intent text -->
+    <string name="share_progress_text">Danas sam unio/unijela %1$d / %2$d kcal s Praćačem Kalorija!</string>
+
+    <!-- Onboarding step subtitles and missing hints -->
+    <string name="onboarding_step_identity_title">O vama</string>
+    <string name="onboarding_step_identity_subtitle">Recite nam nešto o sebi kako bismo personalizirali vaš plan.</string>
+    <string name="onboarding_step_body_title">Vaše tijelo</string>
+    <string name="onboarding_step_body_subtitle">Koristimo ove podatke za izračun vašeg dnevnog cilja kalorija.</string>
+    <string name="onboarding_step_goal_title">Vaš cilj</string>
+    <string name="onboarding_step_goal_subtitle">Odaberite što želite postići.</string>
+    <string name="hint_height_cm">Visina (cm)</string>
+    <string name="hint_weight_kg">Težina (kg)</string>
+    <string name="hint_activity_level">Razina aktivnosti</string>
+
+    <!-- Formatted values -->
+    <string name="format_kcal">%d kcal</string>
+    <string name="format_kcal_target">Dnevni cilj: %d kcal</string>
+
+    <!-- Errors and validation -->
+    <string name="error_required">Ovo polje je obavezno</string>
+    <string name="error_invalid_number">Unesite valjani broj</string>
+    <string name="error_value_too_low">Vrijednost mora biti najmanje %d</string>
+    <string name="error_value_too_high">Vrijednost mora biti najviše %d</string>
+    <string name="error_no_internet">Nema internetske veze</string>
+    <string name="error_network">Greška mreže. Pokušajte ponovo.</string>
+    <string name="error_fill_all_fields">Molimo ispunite sva obavezna polja.</string>
+
+    <!-- Content descriptions (accessibility) -->
+    <string name="cd_calorie_ring">Kružni prikaz napretka kalorija</string>
+    <string name="cd_delete_food">Obriši unos hrane</string>
+    <string name="cd_add_food">Unesi obrok</string>
+    <string name="cd_app_logo">Logo Praćača Kalorija</string>
+</resources>
